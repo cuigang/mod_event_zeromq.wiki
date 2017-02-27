@@ -1,4 +1,4 @@
-# FAQ:
+# Frequently Asked Questions (常见问题)
 
 ## 1. **libzmq.so.5: cannot open shared object file: No such file or directory**
 
